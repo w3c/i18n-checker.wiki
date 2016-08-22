@@ -14,4 +14,4 @@ A copy of each of the test files at the URL just mentioned is also stored in the
 
 There is some documentation of the basic code structure.  I'm not sure how up to date it is. You can find it in the `docs` directory.
 
-What _is_ up to date is the file `docs/checker.en.php`. This list all the checks made by the checker, and points to source information and tests for each check.  Because you can't run PHP from github, this file is copied to https://www.w3.org/International/quicktips/checker when a checker update is released. This page draws the text of the messages etc. directly from the `langs/en.properties` file.
+What _is_ up to date is the file `docs/checker.en.php`. This lists all the checks made by the checker, and points to source information and tests for each check. It draws the text of the messages etc. directly from the `langs/en.properties` file. Because you can't run PHP from github, this file is copied to https://www.w3.org/International/quicktips/checker when a checker update is released.
