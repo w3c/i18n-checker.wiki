@@ -1,4 +1,10 @@
+##Dependencies
 
+You will need PHP5 with the `intl` module installed.
+
+##Main entry point
+
+The checker is run by invoking `www/check.php`.  In the live version of the checker, the `www` is not part of the URL.
 
 ##Tests
 
