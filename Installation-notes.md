@@ -6,6 +6,12 @@ You will need PHP5 with the `intl` module installed.
 
 The checker is run by invoking `www/check.php`.  In the live version of the checker, the `www` is not part of the URL.
 
+##Documentation
+
+There is some documentation of the basic code structure.  I'm not sure how up to date it is. You can find it in the `docs` directory.
+
+What _is_ up to date is the file `doc/checker.en.php`. This lists all the checks made by the checker, and points to source information and tests for each check. It draws the text of the messages etc. directly from the `langs/en.properties` file. Because you can't run PHP from github, this file is copied to https://www.w3.org/International/quicktips/checker when a checker update is released.
+
 ##Tests
 
 The package comes with a set of regression tests. Run the file `tests/index.php`.
@@ -17,12 +23,6 @@ The tests `i18n.conf` file in the `conf` directory points to the location of the
 In the `tests` directory you will find the files generate.php, data.php and non-nfc.php, which are used for running the tests. The file data.php contains the actual logic for the tests.
 
 A copy of the files can be found under https://www.w3.org/International/tests/i18n-checker/ when a checker update is released. To run the tests from this directory you will need to change the test_url setting to point to them.
-
-##Documentation
-
-There is some documentation of the basic code structure.  I'm not sure how up to date it is. You can find it in the `docs` directory.
-
-What _is_ up to date is the file `doc/checker.en.php`. This lists all the checks made by the checker, and points to source information and tests for each check. It draws the text of the messages etc. directly from the `langs/en.properties` file. Because you can't run PHP from github, this file is copied to https://www.w3.org/International/quicktips/checker when a checker update is released.
 
 ##Release procedure
 
