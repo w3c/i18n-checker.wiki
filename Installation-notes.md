@@ -18,7 +18,7 @@ The package comes with a set of regression tests. Run the file `tests/index.php`
 
 The test prompts are in the `tests_xxx.properties` files in the `tests` directory. 
 
-The tests `i18n.conf` file in the `conf` directory points to the location of the tests themselves after `test_url=`.  Because github can't run PHP files, the expectation is that the tests will be run on a PHP-aware client during development. That location should point to your local installation with a path ending in `/i18n-checker/tests/generate`.
+The tests `i18n.conf` file in the `conf` directory points to the location of the tests themselves after `test_url=`.  Because github can't run PHP files, the expectation is that the tests will be run on a PHP-aware client during development. That location should point to your local installation with a path ending in `tests/generate`.
 
 In the `tests` directory you will find the files generate.php, data.php and non-nfc.php, which are used for running the tests. The file data.php contains the actual logic for the tests.
 
