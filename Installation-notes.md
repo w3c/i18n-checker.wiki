@@ -26,7 +26,7 @@ A copy of the files can be found under https://www.w3.org/International/tests/i1
 
 ##Language tag data
 
-The class.Parser.php file contains two lists of valid language subtags in the variables $languages and $otherSubtags.  These need to be updated periodically, as IANA updates its registry.  To do so, run tools/createsubtagvars.php in a browser, and replace the current source code with the output produced by the tool.
+The class.Parser.php file contains two lists of valid language subtags in the variables `$languages` and `$otherSubtags`.  These need to be updated periodically, as IANA updates its registry.  To do so, run tools/createsubtagvars.php in a browser, and replace the current source code with the output produced by the tool.
 
 
 ##Release procedure
