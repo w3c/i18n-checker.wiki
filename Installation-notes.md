@@ -5,6 +5,7 @@ You will need PHP5 with these modules installed and enabled:
 * `php-intl`
 * `php-mbstring`
 * `php-curl`
+* `php-xml`
 
 ## Main entry point
 
