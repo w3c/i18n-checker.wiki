@@ -37,3 +37,4 @@ The class.Parser.php file contains two lists of valid language subtags in the va
 
 1. copy the test files to /International/tests/i18n-checker/
 2. copy the checker.en.php file and the en.properties file to /International/quicktips/doc/
+3. update the version in the footer_version variable in en.properties (and any translations eventually)
