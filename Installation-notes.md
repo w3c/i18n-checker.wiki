@@ -2,9 +2,9 @@
 
 You will need PHP5 with these modules installed and enabled:
 
+* `php-curl`
 * `php-intl`
 * `php-mbstring`
-* `php-curl`
 * `php-xml`
 
 ## Main entry point
