@@ -19,7 +19,7 @@ What _is_ up to date is the file `doc/checker.en.php`. This lists all the checks
 
 ## Tests
 
-The package comes with a set of regression tests. Run the file `tests/index.php`.
+The package comes with a set of regression tests. Run the file `www/test.php`.
 
 The test prompts are in the `tests_xxx.properties` files in the `tests` directory. 
 
