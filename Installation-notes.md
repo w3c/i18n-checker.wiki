@@ -29,12 +29,12 @@ In the `tests` directory you will find the files generate.php, data.php and non-
 
 A copy of the files can be found under https://www.w3.org/International/tests/i18n-checker/ when a checker update is released. To run the tests from this directory you will need to change the test_url setting to point to them.
 
-##Language tag data
+## Language tag data
 
 The class.Parser.php file contains two lists of valid language subtags in the variables `$languages` and `$otherSubtags`.  These need to be updated periodically, as IANA updates its registry.  To do so, run tools/createsubtagvars.php in a browser, and replace the current source code with the output produced by the tool.
 
 
-##Release procedure
+## Release procedure
 
 1. copy the test files to /International/tests/i18n-checker/
 2. copy the checker.en.php file and the en.properties file to /International/quicktips/doc/
