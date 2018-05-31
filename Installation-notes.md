@@ -1,6 +1,12 @@
 ## Dependencies
 
-You will need PHP5 with these modules installed and enabled:
+You will need PHP:
+
+```bash
+sudo apt-get install libapache2-mod-php    # assuming you're using Apache HTTPD
+```
+
+With these modules installed and enabled:
 
 * `php-curl`
 * `php-intl`
@@ -9,7 +15,8 @@ You will need PHP5 with these modules installed and enabled:
 
 ## Main entry point
 
-The checker is run by invoking `www/check.php`.  In the live version of the checker, the `www` is not part of the URL.
+The checker is run by invoking `www/check.php`; the default page, `www/index.php`.
+In the live version of the checker, the `www` is not part of the URL (eg, `http://localhost/`).
 
 ## Documentation
 
